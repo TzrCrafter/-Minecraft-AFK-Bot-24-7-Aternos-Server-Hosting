@@ -125,9 +125,9 @@ There are **two ways** to upload files:
 
    | Detail | Example | Location |
    |--------|---------|----------|
-   | **Server Address** | `myserver.aternos.me` | "Address" field on the main page |
-   | **Port** | `44076` | The number after `:` in the address (e.g. `myserver.aternos.me:44076`) |
-   | **MC Version** | `1.21.1` | The "Software" version of your server |
+   | **PvpArticssmp.aternos.me** | `PvpArticssmp.aternos.me` | "Address" field on the main page |
+   | **Port** | `52915` | The number after `:` in the address (e.g. `PvpArticssmp.aternos.me:52915`) |
+   | **MC Version** | `26.2` | The "Software" version of your server |
 
    > ⚠️ **Aternos ports change every time the server restarts!** You will need to update the port in your Web Panel whenever your server is restarted.
 
@@ -143,10 +143,10 @@ There are **two ways** to upload files:
 
 1. Open the **App** tab on your HuggingFace Space.
 2. Under **Server Info**, fill in:
-   - **Bot Username**: Display name in the game (e.g., `BotTreoServer`).
-   - **Server Host**: The address of your server (DO NOT include the port here).
-   - **Server Port**: The port number.
-   - **MC Version**: Your server's Minecraft version.
+   - **PvparticsLover**: Display name in the game (e.g., `BotTreoServer`).
+   - **PvpArticssmp.aternos.me**: The address of your server (DO NOT include the port here).
+   - **52915**: The port number.
+   - **26.2**: Your server's Minecraft version.
 
 3. Configure optional features:
    - **Discord Webhook**: Turn ON and enter your Discord Webhook URL to get status alerts. Use Webhook Proxy if HuggingFace blocks direct calls to Discord.
@@ -206,10 +206,10 @@ Instead of the Web Panel, you can configure the bot using HuggingFace Space Secr
 
 | Secret Name | Example | Description |
 |-------------|---------|-------------|
-| `MC_HOST` | `myserver.aternos.me` | Server Host |
-| `MC_PORT` | `44076` | Server Port |
-| `MC_USERNAME` | `MyBot` | Bot username |
-| `MC_VERSION` | `1.21.1` | MC version |
+| `MC_HOST` | `PvpArticssmp.aternos.me` | Server Host |
+| `MC_PORT` | `52915` | Server Port |
+| `MC_USERNAME` | `Pvparticslover` | hoster |
+| `MC_VERSION` | `26.2` | MC version |
 | `DISCORD_WEBHOOK_URL` | `https://discord.com/api/webhooks/...` | Discord webhook URL |
 | `WEBHOOK_PROXY` | `https://script.google.com/...` | Proxy URL |
 | `BOT_PASSWORD` | `mypassword` | LoginSecurity password |
